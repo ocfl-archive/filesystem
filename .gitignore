@@ -17,3 +17,6 @@
 certs/
 go.work.sum
 go.work
+/.junie/memory/
+/.junie/plans/
+.idea/
